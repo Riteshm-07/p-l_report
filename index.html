@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P&L Dashboard 2026</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<img src="logo.png" class="avatar-img">
+</head>
+
+<body>
+
+
+  <!-- PROFILE -->
+<div class="profile-box">
+  <div class="avatar">R</div>
+  <div class="profile-info">
+    <div class="name">riteesh mahabale</div>
+    <div class="sub">Trader</div>
+  </div>
+</div>
+
+  <!-- ACCOUNT BALANCE -->
+<div class="balance-box" onclick="editBalance()">
+  ₹<span id="balanceAmount">0</span>
+  <div class="balance-label">Account Balance</div>
+</div>
+
+<h1>📊 Trading P&L Dashboard - 2026</h1>
+
+<div class="input-box">
+  <input type="date" id="dateInput">
+  <input type="number" id="plInput" placeholder="Profit / Loss">
+  <button onclick="savePL()">Save</button>
+</div>
+
+<div class="stats">
+  <div id="totalPL">Total: ₹0</div>
+  <div id="winRate">Win Rate: 0%</div>
+</div>
+
+<div id="monthly"></div>
+
+<div id="calendar"></div>
+
+<canvas id="chart"></canvas>
+
+<div id="tooltip"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

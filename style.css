@@ -1,0 +1,203 @@
+body {
+  font-family: Arial;
+  background: #0d1117;
+  color: white;
+  text-align: center;
+}
+
+/* INPUT */
+.input-box { margin: 20px; }
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+button { background: #238636; color: white; }
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 15px;
+}
+
+/* MONTHLY */
+#monthly {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin: 20px;
+}
+
+.month-box {
+  background: #161b22;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* HEATMAP WRAPPER */
+.heatmap-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* WEEKDAY LABELS */
+.weekdays {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  color: #8b949e;
+  margin-top: 30px;
+}
+
+.weekdays div {
+  height: 14px;
+}
+
+/* HEATMAP */
+.heatmap {
+  display: flex;
+  flex-direction: column;
+}
+
+/* MONTH LABELS */
+.months {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.month-label {
+  width: 16px;
+  font-size: 10px;
+  color: #8b949e;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 4px;
+}
+
+.week {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* MONTH GAP */
+.month-gap {
+  margin-left: 10px;
+}
+
+/* DAY BOX */
+.day {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #161b22;
+  cursor: pointer;
+}
+
+/* COLORS */
+.g1 { background: #003d1f; }
+.g2 { background: #006d32; }
+.g3 { background: #00c853; }
+
+.r1 { background: #4d0000; }
+.r2 { background: #b30000; }
+.r3 { background: #ff4d4d; }
+
+.fade { opacity: 0.2; }
+
+/* TOOLTIP */
+#tooltip {
+  position: absolute;
+  background: black;
+  padding: 5px;
+  display: none;
+  font-size: 12px;
+}
+
+/* BALANCE BOX */
+.balance-box {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #161b22;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: right;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  transition: 0.2s;
+}
+
+.balance-box:hover {
+  transform: scale(1.05);
+}
+
+.balance-label {
+  font-size: 11px;
+  color: #8b949e;
+}
+
+/* PROFIT / LOSS COLOR */
+.balance-profit {
+  color: #00c853;
+}
+
+.balance-loss {
+  color: #ff4d4d;
+}
+
+/* PROFILE BOX */
+.profile-box {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #161b22;
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* AVATAR */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #238636;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  font-size: 18px;
+}
+
+/* TEXT */
+.profile-info .name {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.profile-info .sub {
+  font-size: 11px;
+  color: #8b949e;
+}
+
+.avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
